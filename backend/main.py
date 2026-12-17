@@ -14,7 +14,7 @@ connection=psycopg2.connect(
 #Get all students
 
 @app.get('/students')
-def get_all_studnets():
+def get_all_students():
     cursor=connection.cursor()
     cursor.execute('SELECT * FROM students')
     rows=cursor.fetchall()
